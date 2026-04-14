@@ -1,0 +1,12 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "inbox",
+  "userIgnoreFilters": [
+    "_service/",
+    "venv/",
+    "AGENTS.md",
+    "README.md",
+    "inbox/"
+  ],
+  "promptDelete": false
+}

@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "6fb74d7dccc10cb3",
+    "type": "split",
+    "children": [
+      {
+        "id": "6be13f2b48d0598b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "db04e5b927df0d4e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "entities/Проект Биллинг.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Проект Биллинг"
+            }
+          }
+        ]
+      },
+      {
+        "id": "09b7ed66bd73ad4c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "94f18bb2dbfd2a26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "36d5d0268694e3c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "5594e64e9d9aec14",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7f95fc70a086a493",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "b224ac0e51a63e3e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "aa3b4499c3322336",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "54b6a2060cb59fc3",
+    "type": "split",
+    "children": [
+      {
+        "id": "a93a5a35f656a890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3f4ddcc913349545",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AGENTS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для AGENTS"
+            }
+          },
+          {
+            "id": "c3008e75e289382d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "AGENTS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из AGENTS"
+            }
+          },
+          {
+            "id": "924956e3fd3a6186",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "762fb28f591da3fe",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "2354442d3d1a7f69",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AGENTS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура AGENTS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "94f18bb2dbfd2a26",
+  "lastOpenFiles": [
+    "_service/inbox_done/test.md",
+    "entities/Проект Биллинг.md",
+    "inbox_done/2026-04-14.md",
+    "scripts/check_wiki.py",
+    "entities/База данных.md",
+    "claims/CLM-test-002.md",
+    "claims/CLM-test-001.md",
+    "claims/CLM-2026-04-14-hiring-001.md",
+    "claims/CLM-2026-04-14-001.md",
+    "sources/SRC-test.md",
+    "sources/SRC-2026-04-14-hiring.md",
+    "sources/SRC-2026-04-14.md",
+    "inbox_failed",
+    "inbox_done",
+    "scripts",
+    "claims",
+    "sources",
+    "AGENTS.md",
+    "inbox/2026-04-14.md",
+    "_service/inbox_done/2026-04-14.md",
+    "_service/claims/CLM-2026-04-14-001.md",
+    "topics/Найм инженеров.md",
+    "_service/sources/SRC-2026-04-14.md",
+    "inbox/test.md",
+    "_service/claims/CLM-test-002.md",
+    "_service/claims/CLM-test-001.md",
+    "topics/Распределение бизнес-логики.md",
+    "_service/sources/SRC-test.md",
+    "_service/templates/source.md",
+    "_service/test.md",
+    "_service/_service/inbox_failed",
+    "_service/_service/inbox_done",
+    "_service/_service",
+    "_service/inbox",
+    "_service/templates/entity.md",
+    "_service/templates/claim.md"
+  ]
+}
